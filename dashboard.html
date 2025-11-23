@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Welcome, {{ session.username }}</h2>
+
+<a href="{{ url_for('habits') }}">View Habits</a><br><br>
+<a href="{{ url_for('logout') }}">Logout</a>
+<h3>Your Reminders</h3>
+
+<ul>
+{% for h in habits %}
+    {% if h.reminder %}
+        <li>{{ h.name }} – Reminder at: {{ h.reminder }}</li>
+    {% endif %}
+{% endfor %}
+</ul>
+{% endblock %}

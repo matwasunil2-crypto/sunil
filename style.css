@@ -1,0 +1,167 @@
+/* =========================
+   GENERAL PAGE STYLING
+========================= */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f3f5f9;
+    color: #333;
+}
+
+/* Centered container */
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+/* Page titles */
+h1, h2, h3 {
+    text-align: center;
+    font-weight: 600;
+    color: #222;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    background: #4c6ef5;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* =========================
+   FORM STYLING
+========================= */
+form {
+    width: 100%;
+    max-width: 450px;
+    padding: 25px;
+    background: white;
+    margin: 25px auto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #d1d1d1;
+}
+
+label {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    margin-bottom: 18px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #4c6ef5;
+}
+
+/* BUTTONS */
+button, .btn {
+    background: #4c6ef5;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    background: #3b5bdb;
+}
+
+/* Delete button */
+.btn-danger {
+    background: #e03131;
+}
+
+.btn-danger:hover {
+    background: #c92a2a;
+}
+
+/* =========================
+   LIST STYLING
+========================= */
+.list-box {
+    background: white;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 8px;
+    box-shadow: 0 0 8px #d4d4d4;
+}
+
+.list-box h3 {
+    margin-top: 0;
+}
+
+/* =========================
+   TABLE STYLING (entries)
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px #dcdcdc;
+}
+
+th {
+    background: #4c6ef5;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* =========================
+   REMINDER BOX
+========================= */
+.reminder-box {
+    background: #fff5cc;
+    padding: 12px;
+    border-left: 5px solid #f0ad00;
+    margin: 12px 0;
+    border-radius: 6px;
+}
+
+/* =========================
+   PRODUCTIVITY BADGES
+========================= */
+.p-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: white;
+    font-weight: bold;
+}
+
+.p-high { background: #37b24d; }
+.p-medium { background: #f59f00; }
+.p-low { background: #e03131; }

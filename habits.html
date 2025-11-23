@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Your Habits</h2>
+
+<a href="{{ url_for('add_habit') }}">+ Add Habit</a>
+
+<ul>
+{% for h in habits %}
+    <li>
+        <b>{{ h.name }}</b> ({{ h.category }})
+        <a href="/habit/{{ h.id }}/entries">View</a>
+    </li>
+{% endfor %}
+</ul>
+
+{% endblock %}

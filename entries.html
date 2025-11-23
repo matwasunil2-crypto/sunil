@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Entries for {{ habit.name }}</h2>
+
+<form method="POST" action="/habit/{{ habit.id }}/entry/add">
+    <label>Quantity</label>
+    <input type="number" name="quantity">
+
+    <label>Notes</label>
+    <input type="text" name="notes">
+
+    <button type="submit">Add Entry</button>
+</form>
+
+<hr>
+
+<ul>
+{% for e in entries %}
+    <li>
+        {{ e.date }} | {{ e.quantity }} | {{ e.notes }}
+
+        <a href="/entry/{{ e.id }}/edit">Edit</a>
+        <a href="/entry/{{ e.id }}/delete">Delete</a>
+    </li>
+{% endfor %}
+</ul>
+
+{% endblock %}

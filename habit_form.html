@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Add Habit</h2>
+
+<form method="POST">
+    <label>Habit Name</label>
+    <input type="text" name="name" required>
+
+    <label>Category</label>
+    <input type="text" name="category">
+
+    <button type="submit">Add Habit</button>
+</form>
+
+<label>Reminder Time</label>
+<input type="time" name="reminder_time">
+{% endblock %}
